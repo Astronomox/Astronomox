@@ -70,7 +70,6 @@ A few things I've built. Every repo below has a full README.
 - **Winner**, YBLG Hackathon Season 1.0 (Lagos, 2025) with Team Spark, building MonieFlow
 - **Second place**, energy hackathon with Team FCMF, building GridPeer
 - **Builder track**, Paystack AI Builder Challenge (Lagos, 2026)
-- Squad Hackathon 3.0, Zecathon 6.0, the Claude Code Virtual Hackathon and the AKATINS 2026 pre-event challenge
 
 <img src="./hd-reach-out.svg" width="620" alt="Reach out"/>
 
