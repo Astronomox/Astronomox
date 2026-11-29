@@ -466,7 +466,8 @@ def main():
 
     s = summarise(fetch(login, token))
     files = {"stats.svg": draw_stats(s), "langs.svg": draw_langs(s)}
-    for word in ("about", "stack", "now", "how this page works"):
+    for word in ("about", "now", "work", "stack", "hackathons",
+                 "reach out", "how this page works"):
         files[f"hd-{word.replace(' ', '-')}.svg"] = draw_heading(word)
 
     changed = [n for n, svg in files.items()
