@@ -48,7 +48,6 @@ A few things I've built. Every repo below has a full README.
 | [SpendWise](https://github.com/Astronomox/spendwise-app) | Personal finance app that turns Nigerian bank SMS alerts into a full picture of your money |
 | [NomSubz](https://github.com/Astronomox/NomSubz) | Recurring billing engine built on Nomba's payment primitives |
 | [SafetyNet Nigeria](https://github.com/Astronomox/SafetyNet-Nigeria) | Disaster response platform linking citizens, responders and agencies on a live map |
-| [Aegis](https://github.com/Astronomox/Aegis) | Silent distress detection for interstate travel |
 | [Sentinel](https://github.com/Astronomox/Sentinel) | Real-time threat intelligence dashboard powered by Claude |
 | [EnviroGenome Guardian](https://github.com/Astronomox/EnvironGenome) | Environmental health and genomic hazard platform |
 | [Motherboard](https://github.com/Astronomox/Motherboard) | 4K explainer video built in code with Remotion: a laptop motherboard as a city |
